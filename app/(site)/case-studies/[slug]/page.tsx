@@ -88,7 +88,7 @@ export default async function CaseStudyPage({ params }: Props) {
         <div className="wrap detail">
           <article className="detail-main">
             <p className="ind-meta">
-              By <Link href="/about/">{site.founder}</Link>, {site.name}
+              By <Link href="/about/">{site.name}</Link>
               {cs.date && <> · <time dateTime={cs.date}>{dateLabel(cs.date)}</time></>}
             </p>
             {cs.image && <img src={cs.image} alt={`${cs.client} results`} className="detail-img" width={1200} height={630} />}
