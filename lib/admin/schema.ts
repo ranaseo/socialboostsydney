@@ -237,6 +237,7 @@ export const adminPages: AdminPage[] = [
           faqs: [],
           icon: "star",
           image: "",
+          illustration: "",
         },
         fields: [
           { k: "name", label: "Service name", type: "text" },
@@ -250,6 +251,7 @@ export const adminPages: AdminPage[] = [
           { k: "forWho", label: "Who it’s for", type: "list" },
           { k: "icon", label: "Icon", type: "select", options: serviceIconOptions },
           { k: "image", label: "Page image (optional, replaces the icon tile)", type: "image" },
+          { k: "illustration", label: "Banner illustration (optional)", type: "image", help: "Shown on the right of the dark page banner. Leave empty to use the built-in illustration for this service." },
           { k: "faqs", label: "Service FAQs", type: "items", titleKey: "q", newItem: { q: "New question?", a: "" }, addLabel: "Add FAQ", fields: faqFields },
         ],
       },

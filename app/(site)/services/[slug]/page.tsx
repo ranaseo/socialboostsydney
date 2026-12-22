@@ -10,6 +10,7 @@ import PageBanner from "@/components/PageBanner";
 import { faqSchema, serviceSchema } from "@/lib/schema";
 import { waLink } from "@/lib/content";
 import { getContent } from "@/lib/getContent";
+import { serviceIllustration } from "@/lib/site";
 import { seoPages, serviceGuides } from "@/lib/seoPages";
 import { caseStudyPath, visibleCaseStudies } from "@/lib/caseStudies";
 
@@ -54,6 +55,7 @@ export default async function ServicePage({ params }: Props) {
         title={g?.h1 ?? `${s.name} in ${site.address.addressLocality}`}
         crumbs={[{ name: "Services", path: "/services/" }, { name: s.name, path: `/services/${s.slug}/` }]}
         lead={g?.intro ?? s.answer}
+        art={{ src: serviceIllustration(s), alt: `${s.name} illustration` }}
       >
         <p className="price">{s.priceFrom}</p>
       </PageBanner>

@@ -9,6 +9,7 @@ import { LongForm, RelatedLinks } from "@/components/LongForm";
 import PageBanner from "@/components/PageBanner";
 import { waLink } from "@/lib/content";
 import { getContent } from "@/lib/getContent";
+import { serviceIllustration } from "@/lib/site";
 import { faqSchema, landingServiceSchema } from "@/lib/schema";
 import { seoPages } from "@/lib/seoPages";
 
@@ -55,6 +56,7 @@ export default async function SeoLandingPage({ params }: Props) {
           { name: p.name, path },
         ]}
         lead={p.intro}
+        art={parent ? { src: serviceIllustration(parent), alt: `${p.name} illustration` } : undefined}
       >
         {parent && <p className="price">{parent.priceFrom}</p>}
         {p.area && (
