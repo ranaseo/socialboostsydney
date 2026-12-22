@@ -374,7 +374,7 @@ export const seoPages: SeoPage[] = [
       {
         h: "Why choose an SEO consultant over a large agency",
         p: [
-          "With a consultant you deal with the person doing the work. Social Boost Sydney is led by Al Rubel Rana, an SEO specialist who has ranked more than 5,000 keywords and generated over 20,000 leads through his campaigns. You get direct answers, a plan written for your business, and no long lock-in contracts: after the first three months, work continues month to month.",
+          "With a consultant you deal with the person doing the work. Our team has ranked more than 5,000 keywords and generated over 20,000 leads for clients. You get direct answers, a plan written for your business, and no long lock-in contracts: after the first three months, work continues month to month.",
         ],
       },
     ],

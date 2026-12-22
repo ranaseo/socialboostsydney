@@ -62,7 +62,7 @@ export default async function IndustryPage({ params }: Props) {
         <div className="wrap detail">
           <article className="detail-main">
             <p className="ind-meta">
-              By <Link href="/about/">{site.founder}</Link>, {site.name} · Updated <time dateTime={INDUSTRIES_UPDATED}>{updatedLabel}</time>
+              By <Link href="/about/">{site.name}</Link> · Updated <time dateTime={INDUSTRIES_UPDATED}>{updatedLabel}</time>
             </p>
             <h2>Why marketing is hard for {lower} in {site.address.addressLocality}</h2>
             <ul className="ticks">{i.problems.map((p) => <li key={p}><Check /> {p}</li>)}</ul>

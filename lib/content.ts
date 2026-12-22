@@ -30,12 +30,6 @@ export const defaultContent = {
       "Answer engine optimisation",
       "Generative engine optimisation",
     ],
-    founderRole: "Founder, SEO and social media",
-    founderInitials: "AR",
-    founderPhoto: "",
-    founderBio:
-      "Al Rubel Rana is an SEO specialist and social media manager. He has ranked more than 5,000 keywords and brought in over 20,000 leads for clients through SEO, Meta ads and social campaigns. He also trains business owners and marketers, so if you want to understand what we are doing and why, he will happily walk you through it.",
-    founderSkills: ["SEO", "Meta Ads", "Branding", "Canva & design", "Training"],
   },
   brand: {
     logo: "/brand/logo-horizontal-primary.svg",
@@ -72,7 +66,7 @@ export const defaultContent = {
     aboutEyebrow: "About us",
     aboutTitle: "Social, ads and search, handled by one team",
     aboutText:
-      "A lot of small businesses end up with one person posting on Facebook, another running Google, and nobody checking whether any of it brings in work. We look after all of it together and judge it on the enquiries it brings in. Social Boost Sydney was started by digital marketer Al Rubel Rana.",
+      "A lot of small businesses end up with one person posting on Facebook, another running Google, and nobody checking whether any of it brings in work. We look after all of it together and judge it on the enquiries it brings in.",
     aboutButton: { label: "More about us", href: "/about/" } as Link,
     servicesEyebrow: "Services",
     servicesTitle: "What we can take off your plate",
@@ -89,7 +83,6 @@ export const defaultContent = {
     ],
     areasTitle: "Areas we serve",
     areasNote: "Plus remote clients Australia-wide.",
-    founderEyebrow: "Who you will deal with",
     faqEyebrow: "FAQ",
     faqTitle: "Questions we get before people sign up",
     faqText: "Costs, contracts, how long things take and who owns what.",
@@ -97,8 +90,13 @@ export const defaultContent = {
   about: {
     bannerTitle: "About Social Boost Sydney",
     bannerLead:
-      "Social Boost Sydney is a social media marketing agency based in Sydney, NSW, founded by digital marketer Al Rubel Rana. We help local and online businesses turn social media and search into a steady flow of enquiries.",
-    founderEyebrow: "Our founder",
+      "Social Boost Sydney is a social media marketing agency based in Sydney, NSW. We help local and online businesses turn social media and search into a steady flow of enquiries.",
+    storyEyebrow: "Who we are",
+    storyTitle: "A Sydney agency that measures success in enquiries",
+    storyText:
+      "We help local and online businesses get more calls, bookings and sales from social media and search. Content, ads and SEO are planned and run by one team, every enquiry is tracked, and you get a plain-English report each month showing what worked and what changes next.",
+    servicesLabel: "What we look after",
+    storyButton: { label: "See our case studies", href: "/case-studies/" } as Link,
     beliefsEyebrow: "How we work",
     beliefsTitle: "A few rules we stick to",
     beliefsPoints: [
@@ -155,7 +153,7 @@ export const defaultContent = {
     about: {
       title: "About Social Boost Sydney | Sydney Social Media Agency",
       description:
-        "Meet Social Boost Sydney, a Sydney social media marketing agency founded by digital marketer Al Rubel Rana. Social, ads, content, local SEO and ecommerce SEO under one roof.",
+        "Meet Social Boost Sydney, a Sydney social media marketing agency. Social, ads, content, local SEO and ecommerce SEO under one roof.",
     } as PageSeo,
     services: {
       title: "Social Media Marketing Services Sydney | Social Boost Sydney",
