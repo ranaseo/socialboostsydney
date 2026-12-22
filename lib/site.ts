@@ -65,7 +65,17 @@ export type Service = {
   faqs: Faq[];
   icon?: string; // key from components/Icons `icons`; defaults to the slug
   image?: string; // optional image URL shown on the service page
+  illustration?: string; // optional banner illustration URL; defaults to /illustrations/services/<slug>.svg
 };
+
+// Built-in banner illustrations (public/illustrations/services/). Services added later in the admin
+// get the generic one unless an illustration is uploaded for them.
+const builtInIllustrations = new Set(["social-media-management", "facebook-instagram-ads", "tiktok-marketing", "content-creation", "local-seo", "ecommerce-seo"]);
+
+export function serviceIllustration(s: Pick<Service, "slug" | "illustration">): string {
+  if (s.illustration) return s.illustration;
+  return `/illustrations/services/${builtInIllustrations.has(s.slug) ? s.slug : "default"}.svg`;
+}
 
 export const services: Service[] = [
   {
