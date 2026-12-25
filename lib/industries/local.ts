@@ -8,7 +8,7 @@ export const localIndustries: Industry[] = [
     name: "Cleaning Companies",
     group: G,
     primaryKeyword: "cleaning business marketing",
-    title: "Cleaning Business Marketing Sydney | SEO & Ads | Social Boost",
+    title: "Cleaning Business Marketing Sydney | SEO & Ads",
     h1: "Marketing for Cleaning Companies in Sydney",
     metaDescription:
       "Get more end of lease, office and home cleaning jobs in Sydney with local SEO, Google Maps and Facebook ads built for cleaning businesses. Free audit.",
@@ -72,7 +72,7 @@ export const localIndustries: Industry[] = [
     name: "Plumbers",
     group: G,
     primaryKeyword: "SEO for plumbers",
-    title: "Plumber Marketing Sydney | SEO & Ads for Plumbers | Social Boost",
+    title: "Plumber Marketing Sydney | SEO & Ads for Plumbers",
     h1: "Plumber Marketing & SEO in Sydney",
     metaDescription:
       "More booked plumbing jobs, fewer tyre-kickers. Local SEO, Google Maps and ads for Sydney plumbers, with every call and form lead tracked. Free audit.",

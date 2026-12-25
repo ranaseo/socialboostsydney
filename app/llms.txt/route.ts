@@ -17,7 +17,6 @@ export async function GET() {
 
 - Location: ${site.address.addressLocality} ${site.address.addressRegion} ${site.address.postalCode}, Australia
 - Service area: Greater Sydney (${site.areas.join(", ")}) and remote clients Australia-wide
-- Founder: ${site.founder}
 - Contact: ${site.email}, phone and WhatsApp ${site.phoneDisplay} (https://wa.me/${site.whatsapp.replace(/\D/g, "")})
 - Hours: ${site.hoursDisplay} AEST
 
