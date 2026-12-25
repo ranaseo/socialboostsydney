@@ -9,7 +9,7 @@ export type Industry = {
   name: string; // "Plumbers"
   group: string; // hub grouping
   primaryKeyword: string;
-  title: string; // <title>, 65 characters or fewer
+  title: string; // <title>, 60 characters or fewer
   h1: string;
   metaDescription: string;
   card: string; // one line for the hub card

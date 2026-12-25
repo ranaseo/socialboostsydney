@@ -9,7 +9,7 @@ export const professionalIndustries: Industry[] = [
     name: "Real Estate Agents",
     group: P,
     primaryKeyword: "marketing for real estate agents",
-    title: "Real Estate Agent Marketing Sydney | Social & Ads | Social Boost",
+    title: "Real Estate Agent Marketing Sydney | Social & Ads",
     h1: "Marketing for Real Estate Agents in Sydney",
     metaDescription:
       "Personal-brand social media, video and Meta ads that win Sydney agents more appraisals and listings. Free strategy call.",
@@ -145,7 +145,7 @@ export const professionalIndustries: Industry[] = [
     name: "Law Firms",
     group: P,
     primaryKeyword: "law firm marketing",
-    title: "Law Firm Marketing Sydney | SEO & Ads for Lawyers | Social Boost",
+    title: "Law Firm Marketing Sydney | SEO & Ads for Lawyers",
     h1: "Law Firm Marketing in Sydney",
     metaDescription:
       "SEO and ads for Sydney law firms and conveyancers, written with NSW legal advertising rules in mind. More qualified enquiries. Free audit.",

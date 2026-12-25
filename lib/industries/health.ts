@@ -12,7 +12,7 @@ export const healthIndustries: Industry[] = [
     name: "Dentists",
     group: G,
     primaryKeyword: "dental marketing",
-    title: "Dental Marketing Sydney | SEO & Ads for Dentists | Social Boost",
+    title: "Dental Marketing Sydney | SEO & Ads for Dentists",
     h1: "Dental Marketing for Sydney Practices",
     metaDescription:
       "AHPRA-aware SEO, ads and social media that bring Sydney dental practices new patients for implants, Invisalign, emergencies and check-ups. Free audit.",
@@ -207,7 +207,7 @@ export const healthIndustries: Industry[] = [
     name: "Salons, Beauty & Spas",
     group: G,
     primaryKeyword: "salon marketing",
-    title: "Salon & Beauty Marketing Sydney | Social & Ads | Social Boost",
+    title: "Salon & Beauty Marketing Sydney | Social & Ads",
     h1: "Marketing for Salons, Beauty & Spas in Sydney",
     metaDescription:
       "Instagram, TikTok and Meta ads that fill Sydney salon, beauty and spa booking calendars, plus Google Maps SEO for near me searches. Free audit.",
@@ -339,7 +339,7 @@ export const healthIndustries: Industry[] = [
     name: "Restaurants, Cafes & Catering",
     group: H,
     primaryKeyword: "restaurant marketing",
-    title: "Restaurant & Cafe Marketing Sydney | Social & Ads | Social Boost",
+    title: "Restaurant & Cafe Marketing Sydney | Social & Ads",
     h1: "Restaurant & Cafe Marketing in Sydney",
     metaDescription:
       "Instagram, TikTok, Google Maps and local ads that bring more diners and orders to Sydney restaurants, cafes and caterers. Free audit.",
