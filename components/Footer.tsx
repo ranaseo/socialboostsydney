@@ -24,6 +24,7 @@ export default function Footer({ c }: { c: SiteContent }) {
             <li><Link href="/services/">Services</Link></li>
             <li><Link href="/industries/">Businesses we help</Link></li>
             <li><Link href="/case-studies/">Case studies</Link></li>
+            <li><Link href="/blog/">Blog</Link></li>
             <li><Link href="/faq/">FAQ</Link></li>
             <li><Link href="/contact/">Contact</Link></li>
           </ul>

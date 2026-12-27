@@ -421,3 +421,29 @@ p { margin: 0 0 1em; }
   *, *::before, *::after { transition-duration: 0ms !important; animation: none !important; }
   html { scroll-behavior: auto; }
 }
+
+/* Blog */
+.post-meta { margin: 20px 0 0; font-size: .875rem; color: var(--on-dark-2); }
+.post-quick { background: var(--soft); border-radius: var(--r); padding: 24px 28px 8px; margin-bottom: 32px; }
+.detail-main .post-quick h2, .detail-main .post-toc h2 { font-size: 1.125rem; margin: 0 0 8px; }
+.post-quick .ticks { margin-bottom: 8px; }
+.post-quick .ticks li:last-child { border-bottom: 0; }
+.post-toc { border: 1px solid var(--line); border-radius: var(--r); padding: 20px 28px; margin-bottom: 40px; }
+.post-toc ol { margin: 0; padding-left: 1.2em; display: grid; gap: 6px; }
+.post-toc a { text-decoration: none; }
+.post-toc a:hover { text-decoration: underline; }
+.post .lf { scroll-margin-top: 100px; }
+.post .ticks li span { flex: 1; }
+.post-steps { padding-left: 1.4em; margin: 0 0 24px; max-width: 72ch; }
+.post-steps li { padding: 8px 0 8px 6px; }
+.post-steps li::marker { font-weight: 700; }
+.post-note { background: var(--soft); border-left: 4px solid var(--yellow); border-radius: 0 var(--r) var(--r) 0; padding: 18px 22px; margin: 0 0 24px; max-width: 72ch; }
+.post-note p { margin: 0 0 10px; font-size: .9375rem; }
+.post-note p:last-child { margin-bottom: 0; }
+.post-sources ul { padding-left: 1.2em; }
+.post-sources li { padding: 4px 0; }
+.post-sources p { color: var(--grey); font-size: .875rem; }
+.post-service { font-size: .875rem; color: var(--grey); margin: 0; }
+.blog-grid .ind-card h2 { font-size: 1.1875rem; font-weight: 600; margin: 0 0 10px; line-height: 1.35; }
+.post-card-meta { font-size: .8125rem; color: var(--grey); margin-bottom: 8px; }
+#faq { scroll-margin-top: 100px; }
