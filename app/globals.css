@@ -447,3 +447,9 @@ p { margin: 0 0 1em; }
 .blog-grid .ind-card h2 { font-size: 1.1875rem; font-weight: 600; margin: 0 0 10px; line-height: 1.35; }
 .post-card-meta { font-size: .8125rem; color: var(--grey); margin-bottom: 8px; }
 #faq { scroll-margin-top: 100px; }
+.post-fig { margin: 8px 0 28px; }
+.post-fig img { width: 100%; height: auto; border-radius: var(--r); border: 1px solid var(--line); display: block; }
+.post-fig figcaption { font-size: .875rem; color: var(--grey); margin-top: 10px; max-width: 72ch; }
+.post-card-img { width: calc(100% + 56px); max-width: none; height: auto; margin: -28px -28px 20px; border-radius: var(--r) var(--r) 0 0; display: block; }
+.blog-grid { grid-template-columns: repeat(2, 1fr); }
+@media (max-width: 640px) { .blog-grid { grid-template-columns: 1fr; } }

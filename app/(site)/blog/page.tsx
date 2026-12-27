@@ -4,7 +4,7 @@ import Cta from "@/components/Cta";
 import { Arrow } from "@/components/Icons";
 import JsonLd from "@/components/JsonLd";
 import PageBanner from "@/components/PageBanner";
-import { blogHub, blogPath, blogPosts } from "@/lib/blog";
+import { blogHub, blogPath, blogPosts, featuredImage } from "@/lib/blog";
 import { getContent } from "@/lib/getContent";
 import { itemListSchema } from "@/lib/schema";
 
@@ -27,6 +27,7 @@ export default async function BlogPage() {
           <div className="ind-grid blog-grid">
             {posts.map((p) => (
               <Link key={p.slug} href={blogPath(p)} className="ind-card">
+                <img className="post-card-img" src={featuredImage(p)} alt={p.featuredAlt} width={1200} height={630} loading="lazy" decoding="async" />
                 <span className="post-card-meta">{p.readMins} min read</span>
                 <h2>{p.h1}</h2>
                 <p>{p.card}</p>

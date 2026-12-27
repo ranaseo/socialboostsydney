@@ -8,7 +8,7 @@ import JsonLd from "@/components/JsonLd";
 import { RelatedLinks } from "@/components/LongForm";
 import PageBanner from "@/components/PageBanner";
 import RichText, { stripLinks } from "@/components/RichText";
-import { blogPath, blogPosts, type BlogPost } from "@/lib/blog";
+import { blogPath, blogPosts, featuredImage, type BlogPost } from "@/lib/blog";
 import { waLink } from "@/lib/content";
 import { getContent } from "@/lib/getContent";
 import { blogPostingSchema, faqSchema } from "@/lib/schema";
@@ -38,7 +38,9 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       url: path,
       publishedTime: p.published,
       modifiedTime: p.updated,
+      images: [{ url: featuredImage(p), width: 1200, height: 630, alt: p.featuredAlt }],
     },
+    twitter: { card: "summary_large_image", title: p.title, description: p.metaDescription, images: [featuredImage(p)] },
   };
 }
 
@@ -68,12 +70,13 @@ export default async function BlogPostPage({ params }: Props) {
   const service = c.services.find((s) => s.slug === p.serviceSlug);
   return (
     <>
-      <JsonLd data={blogPostingSchema(c, { path, title: p.title, h1: p.h1, description: p.metaDescription, published: p.published, updated: p.updated, keyword: p.keyword, secondary: p.secondary, words: wordCount(p) })} />
+      <JsonLd data={blogPostingSchema(c, { path, title: p.title, h1: p.h1, description: p.metaDescription, published: p.published, updated: p.updated, image: featuredImage(p), keyword: p.keyword, secondary: p.secondary, words: wordCount(p) })} />
       <JsonLd data={faqSchema(p.faqs)} />
       <PageBanner
         title={p.h1}
         crumbs={[{ name: "Blog", path: "/blog/" }, { name: p.h1.split(" (")[0], path }]}
         lead={p.intro}
+        art={{ src: `/blog/${p.slug}/banner.svg`, alt: p.bannerAlt }}
       >
         <p className="post-meta">
           By the {site.name} team · Published <time dateTime={p.published}>{fmtDate(p.published)}</time>
@@ -95,7 +98,14 @@ export default async function BlogPostPage({ params }: Props) {
             {p.sections.map((s) => (
               <section key={s.h} className="lf" id={anchor(s.h)}>
                 <h2>{s.h}</h2>
-                {s.p?.map((t, i) => <p key={i}><RichText text={t} /></p>)}
+                {s.p?.slice(0, 1).map((t, i) => <p key={i}><RichText text={t} /></p>)}
+                {s.figure && (
+                  <figure className="post-fig">
+                    <img src={s.figure.src} alt={s.figure.alt} width={s.figure.width} height={s.figure.height} loading="lazy" decoding="async" />
+                    <figcaption>{s.figure.caption}</figcaption>
+                  </figure>
+                )}
+                {s.p?.slice(1).map((t, i) => <p key={i + 1}><RichText text={t} /></p>)}
                 {s.list && <ul className="ticks">{s.list.map((t) => <li key={t}><Check /> <span><RichText text={t} /></span></li>)}</ul>}
                 {s.steps && <ol className="post-steps">{s.steps.map((t) => <li key={t}><RichText text={t} /></li>)}</ol>}
                 {s.note && <div className="post-note">{s.note.map((t, i) => <p key={i}><RichText text={t} /></p>)}</div>}
