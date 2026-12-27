@@ -172,3 +172,32 @@ export function itemListSchema(baseUrl: string, name: string, items: { name: str
     itemListElement: items.map((it, n) => ({ "@type": "ListItem", position: n + 1, name: it.name, url: `${baseUrl}${it.path}` })),
   };
 }
+
+// Blog posts: BlogPosting with the business as author and publisher.
+export function blogPostingSchema(
+  c: SiteContent,
+  p: { path: string; title: string; h1: string; description: string; published: string; updated: string; keyword: string; secondary: string[]; words: number },
+) {
+  const u = c.business.url;
+  const url = `${u}${p.path}`;
+  const abs = (x: string) => (x.startsWith("http") ? x : `${u}${x}`);
+  return {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "@id": `${url}#article`,
+    headline: p.h1,
+    name: p.title,
+    description: p.description,
+    url,
+    mainEntityOfPage: { "@type": "WebPage", "@id": url },
+    image: abs(c.brand.ogImage),
+    datePublished: p.published,
+    dateModified: p.updated,
+    inLanguage: "en-AU",
+    wordCount: p.words,
+    keywords: [p.keyword, ...p.secondary].join(", "),
+    author: { "@type": "Organization", "@id": `${u}/#organization`, name: c.business.name, url: u },
+    publisher: { "@id": `${u}/#organization` },
+    isPartOf: { "@type": "Blog", "@id": `${u}/blog/#blog`, url: `${u}/blog/`, name: `${c.business.name} blog` },
+  };
+}
