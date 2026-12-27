@@ -176,7 +176,7 @@ export function itemListSchema(baseUrl: string, name: string, items: { name: str
 // Blog posts: BlogPosting with the business as author and publisher.
 export function blogPostingSchema(
   c: SiteContent,
-  p: { path: string; title: string; h1: string; description: string; published: string; updated: string; keyword: string; secondary: string[]; words: number },
+  p: { path: string; title: string; h1: string; description: string; published: string; updated: string; image: string; keyword: string; secondary: string[]; words: number },
 ) {
   const u = c.business.url;
   const url = `${u}${p.path}`;
@@ -190,7 +190,7 @@ export function blogPostingSchema(
     description: p.description,
     url,
     mainEntityOfPage: { "@type": "WebPage", "@id": url },
-    image: abs(c.brand.ogImage),
+    image: { "@type": "ImageObject", url: abs(p.image), width: 1200, height: 630 },
     datePublished: p.published,
     dateModified: p.updated,
     inLanguage: "en-AU",

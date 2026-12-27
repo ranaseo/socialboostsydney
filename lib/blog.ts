@@ -15,7 +15,10 @@ export type BlogSection = {
   steps?: string[]; // numbered list
   note?: string[]; // grey box, e.g. a template or a warning
   after?: string[]; // paragraphs after the list
+  figure?: Figure; // shown after the first paragraph
 };
+
+export type Figure = { src: string; alt: string; caption: string; width: number; height: number };
 
 export type BlogPost = {
   slug: string; // served at /blog/<slug>/
@@ -30,6 +33,10 @@ export type BlogPost = {
   published: string; // YYYY-MM-DD
   updated: string; // YYYY-MM-DD
   readMins: number;
+  // Images live in public/blog/<slug>/: banner.svg (hero illustration) and
+  // featured.png (1200x630, social share, schema image and blog hub card).
+  bannerAlt: string;
+  featuredAlt: string;
   serviceSlug: string; // the service this post leads to
   sections: BlogSection[];
   faqs: Faq[];
@@ -77,6 +84,8 @@ export const blogPosts: BlogPost[] = [
     published: "2026-12-28",
     updated: "2026-12-28",
     readMins: 11,
+    bannerAlt: "Illustration of a Meta ad locked behind a padlock, with a warning sign and a review checklist",
+    featuredAlt: "Meta ad account restricted? A recovery plan for Australian businesses",
     serviceSlug: "facebook-instagram-ads",
     sections: [
       {
@@ -92,6 +101,13 @@ export const blogPosts: BlogPost[] = [
         p: [
           "\"Restricted\" can mean five different things, and each one is fixed in a different place. Open [Meta Business Suite](https://business.facebook.com/) and go to Account Quality (in some accounts it appears as Business support home). It lists every profile, Page, ad account and business portfolio you have access to, with a status next to each.",
         ],
+        figure: {
+          src: "/blog/meta-ad-account-restricted-australia/diagram.webp",
+          alt: "Diagram of where a Meta restriction can sit: your personal Facebook profile, the business portfolio, and the ad account, Facebook Page, Instagram account or a single ad inside it",
+          caption: "A restriction can sit on you, on the business portfolio or on one asset inside it. Find the level first, then fix it there.",
+          width: 1100,
+          height: 690,
+        },
         list: [
           "Your personal profile is restricted from advertising: you personally cannot run or manage ads anywhere, even though the ad account itself may be fine. Another admin can keep the ads running.",
           "The ad account is disabled: nobody can run ads from that account. Common causes are payment problems, sudden spend on a new account or repeated policy breaches.",
@@ -271,6 +287,8 @@ export const blogPosts: BlogPost[] = [
     published: "2026-12-28",
     updated: "2026-12-28",
     readMins: 12,
+    bannerAlt: "Illustration of a business Page card moving from an agency's folder into the business owner's own folder, with a key",
+    featuredAlt: "How to get your Facebook Page back from an old agency",
     serviceSlug: "social-media-management",
     sections: [
       {
@@ -369,6 +387,13 @@ export const blogPosts: BlogPost[] = [
       },
       {
         h: "How to set up your next agency so this never happens again",
+        figure: {
+          src: "/blog/get-facebook-page-back-from-agency/diagram.webp",
+          alt: "Diagram showing your business as owner of the Facebook Page, Instagram, Meta ad account, Pixel, Google Business Profile, Google Analytics, Google Ads, domain and website, with the agency given partner access only",
+          caption: "Your business owns every account; the agency is a guest with partner or manager access you can remove at any time.",
+          width: 1100,
+          height: 591,
+        },
         p: [
           "The fix is simple: your business owns everything, and the agency is a guest. Every account sits in your business portfolio or your business Google account, paid with your card. The agency gets partner or manager access to do the work, and you can remove that access in two clicks if you ever part ways.",
           "That is how we work at Social Boost Sydney. When we take on a new [social media management](/services/social-media-management/) or [Facebook and Instagram ads](/services/facebook-instagram-ads/) client, the first job is often exactly this clean-up: moving the Page, Instagram, Pixel, Google Business Profile and analytics into the client's name, setting up two-factor logins, and documenting who has access to what. Your accounts stay in your name from day one, and after the first three months you are on a month-to-month arrangement.",
@@ -413,3 +438,4 @@ export const blogPosts: BlogPost[] = [
 ];
 
 export const blogPath = (p: { slug: string }) => `/blog/${p.slug}/`;
+export const featuredImage = (p: { slug: string }) => `/blog/${p.slug}/featured.png`;
