@@ -51,7 +51,7 @@ const fmtDate = (d: string) =>
   new Date(`${d}T00:00:00+11:00`).toLocaleDateString("en-AU", { day: "numeric", month: "long", year: "numeric", timeZone: "Australia/Sydney" });
 
 function wordCount(p: BlogPost) {
-  const text = [p.intro, ...p.quick.items, ...p.sections.flatMap((s) => [s.h, ...(s.p ?? []), ...(s.list ?? []), ...(s.steps ?? []), ...(s.note ?? []), ...(s.after ?? [])]), ...p.faqs.flatMap((f) => [f.q, f.a])].join(" ");
+  const text = [p.intro, ...p.quick.items, ...p.sections.flatMap((s) => [s.h, ...(s.p ?? []), ...(s.list ?? []), ...(s.steps ?? []), ...(s.note ?? []), ...(s.after ?? []), ...(s.subs ?? []).flatMap((x) => [x.h, ...x.p])]), ...p.faqs.flatMap((f) => [f.q, f.a])].join(" ");
   return stripLinks(text).split(/\s+/).filter(Boolean).length;
 }
 
@@ -101,7 +101,7 @@ export default async function BlogPostPage({ params }: Props) {
                 {s.p?.slice(0, 1).map((t, i) => <p key={i}><RichText text={t} /></p>)}
                 {s.figure && (
                   <figure className="post-fig">
-                    <img src={s.figure.src} alt={s.figure.alt} width={s.figure.width} height={s.figure.height} loading="lazy" decoding="async" />
+                    <img src={s.figure.src} alt={s.figure.alt} title={s.figure.caption} width={s.figure.width} height={s.figure.height} loading="lazy" decoding="async" />
                     <figcaption>{s.figure.caption}</figcaption>
                   </figure>
                 )}
@@ -110,6 +110,12 @@ export default async function BlogPostPage({ params }: Props) {
                 {s.steps && <ol className="post-steps">{s.steps.map((t) => <li key={t}><RichText text={t} /></li>)}</ol>}
                 {s.note && <div className="post-note">{s.note.map((t, i) => <p key={i}><RichText text={t} /></p>)}</div>}
                 {s.after?.map((t, i) => <p key={i}><RichText text={t} /></p>)}
+                {s.subs?.map((x) => (
+                  <div key={x.h} className="post-sub">
+                    <h3 id={anchor(x.h)}>{x.h}</h3>
+                    {x.p.map((t, i) => <p key={i}><RichText text={t} /></p>)}
+                  </div>
+                ))}
               </section>
             ))}
             <h2 id="faq">Common questions</h2>

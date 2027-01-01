@@ -221,7 +221,7 @@ export const seoPages: SeoPage[] = [
         a: "We work with Chatswood businesses remotely and meet or film on location when a project needs it. Strategy calls, reporting and campaign management happen online.",
       },
     ],
-    related: ["/services/facebook-instagram-ads/", "/facebook-ads-bankstown/", "/services/content-creation/", "/services/social-media-management/"],
+    related: ["/services/facebook-instagram-ads/", "/facebook-ads-bankstown/", "/services/content-creation/", "/services/social-media-management/", "/blog/facebook-lead-ads-fake-leads/"],
   },
 
   // ───────────────────────── Facebook Ads Bankstown ─────────────────────────
@@ -313,7 +313,7 @@ export const seoPages: SeoPage[] = [
         a: "We manage campaigns online for Bankstown businesses and can arrange on-location content shoots when you need fresh photos or videos for ads.",
       },
     ],
-    related: ["/services/facebook-instagram-ads/", "/facebook-ads-chatswood/", "/services/content-creation/", "/services/tiktok-marketing/"],
+    related: ["/services/facebook-instagram-ads/", "/facebook-ads-chatswood/", "/services/content-creation/", "/services/tiktok-marketing/", "/blog/facebook-lead-ads-fake-leads/"],
   },
 
   // ───────────────────────── SEO Consultant Bella Vista ─────────────────────────
@@ -400,7 +400,7 @@ export const seoPages: SeoPage[] = [
         a: "Yes. We can provide a prioritised list of changes for your developer, or make the changes ourselves if you give us access.",
       },
     ],
-    related: ["/services/local-seo/", "/wordpress-seo-sydney/", "/seo-mosman/", "/services/ecommerce-seo/"],
+    related: ["/services/local-seo/", "/wordpress-seo-sydney/", "/seo-mosman/", "/services/ecommerce-seo/", "/blog/rank-on-google-maps-without-a-shopfront/"],
   },
 
   // ───────────────────────── SEO Mosman ─────────────────────────
@@ -486,7 +486,7 @@ export const seoPages: SeoPage[] = [
         a: "Yes. We work with businesses across the Lower North Shore, including Neutral Bay, Cremorne and Cammeray, and across Greater Sydney.",
       },
     ],
-    related: ["/services/local-seo/", "/seo-consultant-bella-vista/", "/wordpress-seo-sydney/", "/facebook-ads-chatswood/"],
+    related: ["/services/local-seo/", "/seo-consultant-bella-vista/", "/wordpress-seo-sydney/", "/facebook-ads-chatswood/", "/blog/rank-on-google-maps-without-a-shopfront/"],
   },
 ];
 
@@ -687,6 +687,10 @@ export const keywordLinks: { label: string; href: string }[] = [
   { label: "SEO Mosman", href: "/seo-mosman/" },
   { label: "Facebook Ads Chatswood", href: "/facebook-ads-chatswood/" },
   { label: "Facebook Ads Bankstown", href: "/facebook-ads-bankstown/" },
+  { label: "Guide: Meta ad account restricted", href: "/blog/meta-ad-account-restricted-australia/" },
+  { label: "Guide: get your Facebook Page back from an agency", href: "/blog/get-facebook-page-back-from-agency/" },
+  { label: "Guide: stop fake leads from Facebook lead ads", href: "/blog/facebook-lead-ads-fake-leads/" },
+  { label: "Guide: rank on Google Maps without a shopfront", href: "/blog/rank-on-google-maps-without-a-shopfront/" },
 ];
 
 export const linkLabel = (href: string) => keywordLinks.find((l) => l.href === href)?.label;
