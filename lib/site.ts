@@ -84,7 +84,7 @@ export const services: Service[] = [
     short: "Monthly content, posting and community management on Instagram, Facebook, TikTok and LinkedIn.",
     title: "Social Media Management Sydney | Social Boost Sydney",
     metaDescription:
-      "Done-for-you social media management in Sydney. Content calendar, posting, captions, hashtags and community replies on Instagram, Facebook, TikTok and LinkedIn.",
+      "Done-for-you social media management in Sydney: content calendar, posting, captions and community replies on Instagram, Facebook, TikTok and LinkedIn.",
     answer:
       "Social media management is when an agency plans, creates, posts and replies on your social accounts for you. Social Boost Sydney handles your content calendar, design, captions, scheduling and comment replies every month, and sends you a plain-English report on reach, engagement and enquiries.",
     includes: [
@@ -165,7 +165,7 @@ export const services: Service[] = [
     slug: "content-creation",
     name: "Content Creation",
     short: "Reels, short-form video, photography and UGC-style content shot in Sydney.",
-    title: "Social Media Content Creation Sydney | Reels & UGC | Social Boost Sydney",
+    title: "Social Media Content Creation Sydney | Reels & UGC",
     metaDescription:
       "Social media content creation in Sydney: Reels, TikToks, product photography and UGC-style videos filmed and edited for your brand.",
     answer:
@@ -190,7 +190,7 @@ export const services: Service[] = [
     slug: "local-seo",
     name: "Local SEO & Google Business Profile",
     short: "Rank in Google Maps and AI answers for “near me” searches across Sydney.",
-    title: "Local SEO Sydney & Google Business Profile | Social Boost Sydney",
+    title: "Local SEO Sydney & Google Business Profile | Social Boost",
     metaDescription:
       "Local SEO in Sydney: Google Business Profile optimisation, local citations, reviews strategy, suburb pages and AI search (AEO/GEO) visibility.",
     answer:
@@ -219,9 +219,9 @@ export const services: Service[] = [
     slug: "ecommerce-seo",
     name: "Ecommerce SEO",
     short: "Shopify and WooCommerce SEO that gets product and category pages ranking and selling.",
-    title: "Ecommerce SEO Sydney | Shopify & WooCommerce SEO | Social Boost Sydney",
+    title: "Ecommerce SEO Sydney | Shopify & WooCommerce | Social Boost",
     metaDescription:
-      "Ecommerce SEO in Sydney for Shopify and WooCommerce stores: technical fixes, category and product page optimisation, product schema, Merchant Center and AI shopping visibility.",
+      "Ecommerce SEO in Sydney for Shopify and WooCommerce stores: technical fixes, category and product pages, product schema, Merchant Center and AI shopping.",
     answer:
       "Ecommerce SEO is the work that gets an online store's category and product pages found in Google, Google Shopping and AI shopping answers. Social Boost Sydney fixes technical issues, researches buyer keywords, rewrites category and product pages, adds product schema and connects Google Merchant Center so more searches turn into sales.",
     includes: [

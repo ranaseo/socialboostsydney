@@ -12,6 +12,11 @@ export type PageSeo = { title: string; description: string };
 export type Item = { t: string; d: string };
 export type Stat = { n: string; l: string };
 
+// Home page meta description: kept to 155 characters or fewer so Google shows it
+// in full. site.description stays longer for schema and llms.txt.
+const homeDescription =
+  "Sydney social media marketing agency: Instagram, Facebook, TikTok and LinkedIn management, Meta ads, short-form video, and local and ecommerce SEO.";
+
 export const defaultContent = {
   business: {
     ...site,
@@ -148,7 +153,7 @@ export const defaultContent = {
     defaultTitle: "Social Media Marketing Agency Sydney | Social Boost Sydney",
     home: {
       title: "Social Media Marketing Agency Sydney | Social Boost Sydney",
-      description: site.description,
+      description: homeDescription,
     } as PageSeo,
     about: {
       title: "About Social Boost Sydney | Sydney Social Media Agency",
@@ -161,7 +166,7 @@ export const defaultContent = {
         "Social media management, Facebook & Instagram ads, TikTok marketing, content creation, local SEO and ecommerce SEO for Sydney businesses.",
     } as PageSeo,
     faq: {
-      title: "Social Media Marketing FAQ Sydney | Costs, Results & Contracts",
+      title: "Social Media Marketing FAQ Sydney | Costs & Results",
       description:
         "Straight answers about social media marketing in Sydney: agency costs, ad budgets, how long results take, TikTok, local SEO, ecommerce SEO, AEO and GEO.",
     } as PageSeo,

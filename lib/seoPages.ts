@@ -50,9 +50,9 @@ export const seoPages: SeoPage[] = [
     slug: "wordpress-seo-sydney",
     keyword: "WordPress SEO Sydney",
     name: "WordPress SEO Sydney",
-    title: "WordPress SEO Sydney | Technical & On-Page WordPress SEO | Social Boost Sydney",
+    title: "WordPress SEO Sydney | Technical & On-Page SEO",
     metaDescription:
-      "WordPress SEO in Sydney: speed and Core Web Vitals fixes, Yoast or Rank Math setup, schema, internal linking and content that ranks. Free WordPress SEO audit.",
+      "WordPress SEO in Sydney: Core Web Vitals fixes, Yoast or Rank Math setup, schema, internal linking and content that ranks. Free WordPress SEO audit.",
     h1: "WordPress SEO Sydney",
     intro:
       "WordPress SEO in Sydney is the work of making a WordPress website fast, crawlable and clearly relevant, so Google and AI search tools show it to people in Sydney looking for what you sell. Social Boost Sydney audits your WordPress install, fixes the technical problems that hold it back, sets up your SEO plugin and schema properly, and writes pages that match how Sydney customers actually search.",
@@ -138,9 +138,9 @@ export const seoPages: SeoPage[] = [
     slug: "facebook-ads-chatswood",
     keyword: "Facebook Ads Chatswood",
     name: "Facebook Ads Chatswood",
-    title: "Facebook Ads Chatswood | Meta Ads for Chatswood Businesses | Social Boost Sydney",
+    title: "Facebook Ads Chatswood | Meta Ads Agency | Social Boost",
     metaDescription:
-      "Facebook ads in Chatswood: Meta lead and sales campaigns for Chatswood and North Shore businesses, with local radius targeting, multilingual creative and proper tracking.",
+      "Facebook ads in Chatswood: Meta lead and sales campaigns for North Shore businesses, with radius targeting, multilingual creative and proper tracking.",
     h1: "Facebook Ads Chatswood",
     intro:
       "Facebook ads in Chatswood are Meta campaigns that put your offer in front of people who live, work or shop in Chatswood and the surrounding North Shore. Social Boost Sydney plans the targeting, writes and designs the ads in the languages your customers use, sets up Meta Pixel and Conversions API tracking, and optimises each week for enquiries, bookings or sales rather than likes.",
@@ -229,9 +229,9 @@ export const seoPages: SeoPage[] = [
     slug: "facebook-ads-bankstown",
     keyword: "Facebook Ads Bankstown",
     name: "Facebook Ads Bankstown",
-    title: "Facebook Ads Bankstown | Meta Ads Agency for Bankstown Businesses | Social Boost Sydney",
+    title: "Facebook Ads Bankstown | Meta Ads Agency | Social Boost",
     metaDescription:
-      "Facebook ads in Bankstown: lead, booking and sales campaigns for Bankstown and Canterbury-Bankstown businesses, with Arabic and Vietnamese creative and real tracking.",
+      "Facebook ads in Bankstown: lead, booking and sales campaigns for Canterbury-Bankstown businesses, with Arabic and Vietnamese creative and real tracking.",
     h1: "Facebook Ads Bankstown",
     intro:
       "Facebook ads in Bankstown are paid Meta campaigns that reach people across Bankstown and the Canterbury-Bankstown area on Facebook and Instagram. Social Boost Sydney helps Bankstown businesses turn that reach into calls, bookings and sales, with campaigns built around local suburbs, the languages spoken at home, cultural calendar moments and tracking that shows the cost of each enquiry.",
@@ -321,9 +321,9 @@ export const seoPages: SeoPage[] = [
     slug: "seo-consultant-bella-vista",
     keyword: "SEO Consultant Bella Vista",
     name: "SEO Consultant Bella Vista",
-    title: "SEO Consultant Bella Vista | Norwest & Hills District SEO | Social Boost Sydney",
+    title: "SEO Consultant Bella Vista | Hills District SEO",
     metaDescription:
-      "SEO consultant for Bella Vista, Norwest and Hills District businesses: local SEO, Google Business Profile, B2B and service page SEO, with clear monthly reporting.",
+      "SEO consultant for Bella Vista, Norwest and Hills District businesses: local SEO, Google Business Profile and service page SEO, with clear monthly reports.",
     h1: "SEO Consultant Bella Vista",
     intro:
       "An SEO consultant in Bella Vista helps businesses around Norwest and the Hills District get found on Google when local customers and other businesses search for their services. Social Boost Sydney works as your SEO consultant: we audit your website and Google Business Profile, identify the searches worth winning, and then fix, write and build what is needed to rank, with a clear plan and monthly reporting.",
@@ -408,7 +408,7 @@ export const seoPages: SeoPage[] = [
     slug: "seo-mosman",
     keyword: "SEO Mosman",
     name: "SEO Mosman",
-    title: "SEO Mosman | Local SEO for Mosman & Lower North Shore Businesses | Social Boost Sydney",
+    title: "SEO Mosman | Local SEO Lower North Shore | Social Boost",
     metaDescription:
       "SEO for Mosman businesses: Google Business Profile, local SEO and premium service pages for Military Road, Spit Junction and Lower North Shore businesses.",
     h1: "SEO Mosman",

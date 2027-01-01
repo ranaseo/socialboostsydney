@@ -27,10 +27,10 @@ const CLIENT = {
 };
 const TITLE = "Sydney Cleaning & Pest Control Case Study: Local SEO, Social Media & Content";
 const DESCRIPTION =
-  "How Social Boost Sydney grows a local cleaning and pest control brand with local SEO, Facebook and TikTok marketing and 95+ branded social post designs. Strategy, deliverables and verified Search Console data.";
+  "How local SEO, Facebook and TikTok marketing and 95+ post designs grow a Blacktown cleaning and pest control brand, with verified Search Console data.";
 
 export const metadata: Metadata = {
-  title: { absolute: "Sydney Cleaning & Pest Control Case Study | Local SEO & Social Media" },
+  title: { absolute: "Sydney Cleaning & Pest Case Study | Local SEO & Social Media" },
   description: DESCRIPTION,
   alternates: { canonical: PATH },
   openGraph: {
@@ -203,7 +203,6 @@ export default async function SydneyCleaningCaseStudy() {
               url: CLIENT.website,
               sameAs: [CLIENT.facebook, CLIENT.tiktok],
               address: { "@type": "PostalAddress", addressLocality: "Blacktown", addressRegion: "NSW", addressCountry: "AU" },
-              aggregateRating: { "@type": "AggregateRating", ratingValue: 5, reviewCount: 52 },
             },
             url: `${u}${PATH}`,
           }}

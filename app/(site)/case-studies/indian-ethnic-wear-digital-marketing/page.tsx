@@ -39,13 +39,13 @@ const CLIENT = {
 };
 const TITLE = "Indian Ethnic Wear Case Study: E-commerce SEO, Social Media & Paid Ads in Sydney";
 const DESCRIPTION =
-  "How Social Boost Sydney grows Indian Ethnic Wear, an ethnic fashion e-commerce store in Blacktown, with e-commerce SEO, social media content, Facebook and Instagram marketing and paid advertising. Verified Search Console data only.";
+  "How e-commerce SEO, social media content and paid ads grow Indian Ethnic Wear, a Blacktown ethnic fashion store. Verified Search Console data only.";
 
 // The four reported Google Search Console figures (16-month view in the supplied screenshot).
 const GSC = { clicks: 335, impressions: "10.7K", ctr: 3.1, position: 14.1, period: "16 months", range: "12 Aug to 14 Nov 2026 shown on the graph" };
 
 export const metadata: Metadata = {
-  title: { absolute: "Indian Ethnic Wear Case Study | E-commerce SEO & Social Media Sydney" },
+  title: { absolute: "Indian Ethnic Wear Case Study | Ecommerce SEO & Social Media" },
   description: DESCRIPTION,
   alternates: { canonical: PATH },
   openGraph: {

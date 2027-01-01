@@ -21,7 +21,7 @@ export const industryGroups: { group: string; items: Industry[] }[] = industries
 export const industryPath = (i: Industry) => `/industries/${i.slug}/`;
 
 export const industriesHub = {
-  title: "Businesses We Help in Sydney | Industry Marketing | Social Boost",
+  title: "Businesses We Help in Sydney | Industry Marketing",
   h1: "Businesses We Help in Sydney",
   metaDescription:
     "SEO, social media and ads built for Sydney tradies, clinics, salons, restaurants, professional services and online stores. Find your industry.",

@@ -38,10 +38,10 @@ const CLIENT = {
 };
 const TITLE = "Building a Premium E-commerce Shopping Experience for Indian Ethnic Wear";
 const DESCRIPTION =
-  "E-commerce website design case study: how ethnicwear.com.au was designed and built as an elegant, mobile-friendly WooCommerce store for an Indian fashion retailer in Blacktown, Sydney, with mega-menu navigation, 21 product categories and SEO-ready architecture.";
+  "How we built ethnicwear.com.au, a mobile-friendly WooCommerce store for a Blacktown Indian fashion retailer, with mega menus and 21 categories.";
 
 export const metadata: Metadata = {
-  title: { absolute: "E-commerce Website Design Case Study: Indian Ethnic Wear Sydney" },
+  title: { absolute: "E-commerce Website Design Case Study | Indian Ethnic Wear" },
   description: DESCRIPTION,
   alternates: { canonical: PATH },
   openGraph: {
@@ -82,7 +82,7 @@ const objectives = [
 
 const screens: ShowcaseScreen[] = [
   {
-    key: "home", label: "Homepage", url: "ethnicwear.com.au", src: `${IMG}/home-full.jpg`, w: 1100, h: 5966,
+    key: "home", label: "Homepage", url: "ethnicwear.com.au", src: `${IMG}/home-full.webp`, w: 800, h: 4339,
     alt: "Full-length screenshot of the ethnicwear.com.au homepage with hero slider, category tiles and product sections",
     title: "A homepage that works like a store window",
     points: ["Full-width hero slider for new and festive collections", "Category tiles for suits, kurtis, sarees, lehengas, men and kids", "Product rows with prices, sale badges and quick add to cart", "Store promises, newsletter and full footer navigation"],
@@ -94,7 +94,7 @@ const screens: ShowcaseScreen[] = [
     points: ["Men, Women, Teens, Kids and Diwali departments", "Category lists next to featured new arrivals with prices", "Search, account, wishlist and cart always in the header", "Gold-on-white styling that keeps long menus easy to scan"],
   },
   {
-    key: "shop", label: "Shop", url: "ethnicwear.com.au/shop/", src: `${IMG}/shop.jpg`, w: 1200, h: 1416,
+    key: "shop", label: "Shop", url: "ethnicwear.com.au/shop/", src: `${IMG}/shop.webp`, w: 1100, h: 1298,
     alt: "Shop page on ethnicwear.com.au with sidebar filters and a grid of ethnic wear products",
     title: "A shop page built for browsing",
     points: ["Sidebar filters for category, price and attributes", "Consistent product cards with image, name and AUD price", "Sale badges and sorting controls", "Breadcrumbs back to the department"],
@@ -106,7 +106,7 @@ const screens: ShowcaseScreen[] = [
     points: ["One clean URL per collection under /product-category/", "Large product imagery that shows fabric and embroidery", "Same card layout across all 21 categories", "Space for category descriptions that support SEO"],
   },
   {
-    key: "product", label: "Product", url: "ethnicwear.com.au/product/…", src: `${IMG}/product-full.jpg`, w: 1200, h: 1916,
+    key: "product", label: "Product", url: "ethnicwear.com.au/product/…", src: `${IMG}/product-full.webp`, w: 900, h: 1437,
     alt: "Product page on ethnicwear.com.au with image gallery, price, size options, size guide and product details",
     title: "Product pages that answer questions before they’re asked",
     points: ["Image gallery with thumbnails", "Price, size selection and size guide", "Product details table: fabric, work and what’s included", "“You may also like” suggestions to keep shoppers browsing"],
@@ -340,7 +340,7 @@ export default async function EthnicWearWebsiteDesignCaseStudy() {
             <Reveal>
               <div className="wd-browser">
                 <div className="wd-bar" aria-hidden="true"><i /><i /><i /><span>ethnicwear.com.au</span></div>
-                <div className="wd-screen scroll"><img src={`${IMG}/home-full.jpg`} alt="Full-length screenshot of the ethnicwear.com.au homepage" width={1100} height={5966} loading="lazy" /></div>
+                <div className="wd-screen scroll"><img src={`${IMG}/home-full.webp`} alt="Full-length screenshot of the ethnicwear.com.au homepage" width={800} height={4339} loading="lazy" /></div>
               </div>
               <span className="wd-caption">Desktop homepage, full length</span>
             </Reveal>

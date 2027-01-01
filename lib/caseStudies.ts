@@ -44,7 +44,7 @@ export const caseStudiesPageDefaults = {
 };
 
 export const caseStudiesSeo = {
-  title: "Case Studies | SEO & Social Media Results Sydney | Social Boost",
+  title: "SEO & Social Media Case Studies Sydney | Social Boost",
   description:
     "See how Social Boost Sydney grows local and online businesses with SEO, social media and Meta ads. Real problems, the plan we ran and the results.",
 };
@@ -119,7 +119,7 @@ export const defaultCaseStudies: CaseStudy[] = [
       "We designed and built sydneycleaningandpest.com, a 12-page WordPress website for a family-run cleaning and pest control company in Blacktown. It has a separate, search-ready page for each main service, click-to-call and WhatsApp booking on every page, live Google reviews and local SEO built in. In its first three months the new site appeared in 5,260 Google searches with an average position of 8.8.",
     metaTitle: "Cleaning Company Website Design Case Study | Sydney",
     metaDescription:
-      "How we designed a 12-page, mobile-first WordPress website for a Blacktown cleaning and pest control company, with service pages, WhatsApp booking and local SEO.",
+      "How we designed a 12-page, mobile-first WordPress site for a Blacktown cleaning and pest control firm, with service pages, WhatsApp booking and local SEO.",
     image: "/case-studies/scp/web/web-design-cover.jpg",
     results: [
       { n: "12", l: "pages designed and built" },
@@ -169,9 +169,9 @@ export const defaultCaseStudies: CaseStudy[] = [
     date: "2026-11-16",
     summary:
       "Indian Ethnic Wear is an ethnic fashion e-commerce store in Blacktown, Sydney, selling salwar kameez, silk suits, kurti sets, sharara and palazzo suits, sarees, lehengas, men’s kurtas, Nehru jackets and kids’ ethnic wear. We run its e-commerce SEO, social media marketing, content creation and paid advertising. Google Search Console reports 335 clicks, 10.7K impressions, a 3.1% CTR and an average position of 14.1 over the selected 16-month period.",
-    metaTitle: "Indian Ethnic Wear Case Study | E-commerce SEO & Social Media Sydney",
+    metaTitle: "Indian Ethnic Wear Case Study | Ecommerce SEO & Social Media",
     metaDescription:
-      "How Social Boost Sydney grows an Indian ethnic fashion e-commerce store in Blacktown with e-commerce SEO, social media content and paid ads. Verified Search Console data.",
+      "How we grow an Indian ethnic fashion e-commerce store in Blacktown with e-commerce SEO, social media content and paid ads. Verified Search Console data.",
     image: "/case-studies/iew/web-cover.jpg",
     results: [
       { n: "335", l: "Google clicks (Search Console, 16 months)" },
@@ -217,7 +217,7 @@ export const defaultCaseStudies: CaseStudy[] = [
     date: "2026-11-16",
     summary:
       "We designed and built ethnicwear.com.au, a premium WooCommerce store for an Indian fashion retailer in Blacktown. It brings 121 products across 21 categories for women, men, teens and kids into one elegant, mobile-friendly storefront, with department mega menus, detailed product pages, customer accounts, order tracking and an SEO-ready URL structure.",
-    metaTitle: "E-commerce Website Design Case Study: Indian Ethnic Wear Sydney",
+    metaTitle: "E-commerce Website Design Case Study | Indian Ethnic Wear",
     metaDescription:
       "How ethnicwear.com.au was designed and built as an elegant, mobile-friendly WooCommerce store for an Indian fashion retailer in Blacktown, Sydney.",
     image: "/case-studies/iew-web/cover.jpg",
@@ -429,13 +429,13 @@ export const indexableCaseStudies = (list: CaseStudy[]) => visibleCaseStudies(li
 
 /* ---------------- JSON-LD ---------------- */
 type SchemaCtx = {
-  business: { url: string; name: string; founder: string; address: { addressLocality: string } };
+  business: { url: string; name: string; address: { addressLocality: string } };
   brand: { logo: string; ogImage: string };
 };
 const absUrl = (base: string, u: string) => (u.startsWith("http") ? u : `${base}${u}`);
 
-// One case study: an Article about the client's results, written by the founder,
-// published by the agency, mentioning the services used.
+// One case study: an Article about the client's results, written and published
+// by the agency (no named person, to match the visible page), mentioning the services used.
 export function caseStudySchema(c: SchemaCtx, cs: CaseStudy, serviceNames: { slug: string; name: string }[]) {
   const u = c.business.url;
   const url = `${u}${caseStudyPath(cs)}`;
@@ -452,7 +452,7 @@ export function caseStudySchema(c: SchemaCtx, cs: CaseStudy, serviceNames: { slu
     dateModified: cs.date,
     inLanguage: "en-AU",
     articleSection: "Case studies",
-    author: { "@type": "Person", name: c.business.founder, url: `${u}/about/` },
+    author: { "@id": `${u}/#organization` },
     publisher: { "@id": `${u}/#organization` },
     about: {
       "@type": "Organization",
