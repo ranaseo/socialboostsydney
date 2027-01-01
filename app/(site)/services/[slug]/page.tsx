@@ -6,12 +6,13 @@ import FaqList from "@/components/FaqList";
 import { Arrow, Check, WhatsApp } from "@/components/Icons";
 import JsonLd from "@/components/JsonLd";
 import { LongForm, RelatedLinks } from "@/components/LongForm";
+import { blogPath, blogPosts } from "@/lib/blog";
 import PageBanner from "@/components/PageBanner";
 import { faqSchema, serviceSchema } from "@/lib/schema";
 import { waLink } from "@/lib/content";
 import { getContent } from "@/lib/getContent";
 import { serviceIllustration } from "@/lib/site";
-import { seoPages, serviceGuides } from "@/lib/seoPages";
+import { linkLabel, seoPages, serviceGuides } from "@/lib/seoPages";
 import { caseStudyPath, visibleCaseStudies } from "@/lib/caseStudies";
 
 type Props = { params: Promise<{ slug: string }> };
@@ -45,7 +46,7 @@ export default async function ServicePage({ params }: Props) {
   if (!s) notFound();
   // Long-form guide for services that target a specific search phrase (lib/seoPages.ts).
   const g = serviceGuides[s.slug];
-  const related = [...new Set([...(g?.related ?? []), ...seoPages.filter((p) => p.serviceSlug === s.slug).map((p) => `/${p.slug}/`)])];
+  const related = [...new Set([...(g?.related ?? []), ...seoPages.filter((p) => p.serviceSlug === s.slug).map((p) => `/${p.slug}/`), ...blogPosts.filter((b) => b.serviceSlug === s.slug).map(blogPath)])];
   const faqs = g ? [...s.faqs, ...g.faqs.filter((f) => !s.faqs.some((x) => x.q === f.q))] : s.faqs;
   return (
     <>
@@ -92,7 +93,7 @@ export default async function ServicePage({ params }: Props) {
                 ))}
               </ul>
             </div>
-            {related.length > 0 && <RelatedLinks paths={related} names={Object.fromEntries(services.map((o) => [`/services/${o.slug}/`, o.name]))} />}
+            {related.length > 0 && <RelatedLinks paths={related} names={{ ...Object.fromEntries(services.map((o) => [`/services/${o.slug}/`, o.name])), ...Object.fromEntries(blogPosts.map((b) => [blogPath(b), linkLabel(blogPath(b)) ?? b.h1])) }} />}
             <div className="side-cta">
               <h2 className="side-h">Need help with {s.name}?</h2>
               <p>{c.servicesPage.sidebarTitle}</p>
